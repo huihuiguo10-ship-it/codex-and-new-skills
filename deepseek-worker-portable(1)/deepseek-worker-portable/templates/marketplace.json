@@ -1,0 +1,21 @@
+{
+  "name": "personal-local-plugins",
+  "interface": {
+    "displayName": "Personal Local Plugins"
+  },
+  "plugins": [
+    {
+      "name": "deepseek-worker",
+      "source": {
+        "source": "local",
+        "path": "./.codex/plugins/deepseek-worker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Engineering"
+    }
+  ]
+}
+

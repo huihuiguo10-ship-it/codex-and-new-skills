@@ -1,0 +1,10 @@
+# Append this to C:\Users\<your-user>\.codex\config.toml.
+# This file contains only the environment variable name, not the API Key value.
+
+[plugins."deepseek-worker@personal-local-plugins".mcp_servers.deepseekWorker]
+enabled = true
+env_vars = ["DEEPSEEK_API_KEY"]
+
+# If your config.toml has [shell_environment_policy] with include_only,
+# make sure "DEEPSEEK_API_KEY" is included in that list.
+
